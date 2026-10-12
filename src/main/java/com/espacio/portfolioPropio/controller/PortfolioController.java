@@ -10,9 +10,9 @@ public class PortfolioController {
 
     @Value("${NUMERO_WHATSAPP}")
     private String numeroWhatsapp;
-    @Value("app.amigo-url")
+    @Value("${app.amigo-url}")
     private String amigoUrl;
-    @Value("app.decomood-url")
+    @Value("${app.decomood-url}")
     private String decomoodUrl;
 
 	@GetMapping("/")

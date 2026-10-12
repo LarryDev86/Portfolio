@@ -13,10 +13,10 @@ public class CvController {
 
 	@GetMapping("/cv")
 	public ResponseEntity<Resource> downloadCv() {
-		Resource cv = new ClassPathResource("static/CV_Alfonso_Redondo.pdf");
+		Resource cv = new ClassPathResource("static/CV_Alfonso_Redondo_Java_Backend.pdf");
 		return ResponseEntity.ok()
 				.contentType(MediaType.APPLICATION_PDF)
-				.header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=CV_Alfonso_Redondo.pdf")
+				.header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=CV_Alfonso_Redondo_Java_Backend.pdf")
 				.body(cv);
 	}
 }

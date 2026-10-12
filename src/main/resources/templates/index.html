@@ -8,9 +8,9 @@
     <title>Alfonso Redondo — Desarrollador Java</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;
-    700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" th:href="@{/css/styles.css}">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/styles.css}" href="../static/css/styles.css">
+    <script defer th:src="@{/js/backend-hero.js}" src="../static/js/backend-hero.js"></script>
 </head>
 <body>
 <div class="page-shell">
@@ -52,32 +52,63 @@
                     <span class="location-divider"></span>
                     <span>Java · Spring Boot · REST</span></div>
             </div>
-            <div class="hero-art" aria-label="Ilustración decorativa de código y desarrollo">
-                <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-                <div class="art-sun"></div><div class="art-cross cross-one">✳</div><div class="art-cross cross-two">✳</div>
-                <div class="code-window"><div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>Portfolio.java</span><span class="window-lock">●</span></div>
-                    <div class="code-body">
-                        <div>
-                            <b>01</b>
-                            <code>
-                                <span class="code-purple">public class</span>
-                                <span class="code-green">Alfonso</span>
-                                {</code></div><div><b>02</b><code></code></div><div><b>03</b><code>
-                        <span class="code-purple">private</span>
-                        <span class="code-orange">String</span>
-                        enfoque =</code></div><div><b>04</b><code>
-                        <span class="code-yellow">"backend con propósito"</span>
-                        ;</code></div><div><b>05</b><code></code></div><div><b>06</b><code>
-                        <span class="code-purple">void</span> <span class="code-blue">construir</span>() {</code></div><div><b>07</b><code>
-                        <span class="code-green">aprender</span>();</code></div><div><b>08</b><code>    <span class="code-green">crear</span>(
-                        <span class="code-yellow">"algo útil"</span>);</code></div><div><b>09</b><code>  }</code></div><div><b>10</b><code>}</code></div></div>
-                    <div class="window-bottom"><span><i></i> Java 17</span><span>Spring Boot&nbsp; · &nbsp;UTF-8</span></div>
+            <div class="hero-art backend-hero" data-backend-demo role="group" aria-labelledby="backend-demo-title">
+                <div class="backend-demo">
+                    <div class="backend-demo-heading">
+                        <h2 id="backend-demo-title">Del código a la respuesta.</h2>
+                        <span class="backend-demo-label"><i aria-hidden="true"></i> Demo interactiva</span>
+                    </div>
+            
+                    <div class="backend-request">
+                        <div class="backend-endpoint">
+                            <span class="backend-method">GET</span>
+                            <span>/api/alfonso</span>
+                        </div>
+                        <button class="backend-send" type="button" data-api-send hidden>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                            <span>Enviar petición</span>
+                        </button>
+                    </div>
+            
+                    <ol class="backend-pipeline" aria-label="Recorrido de la petición: Controller, Service y Database">
+                        <li class="backend-node" data-api-node>
+                            <span class="backend-node-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v7a2 2 0 0 0 2 2h7M9 6h7a2 2 0 0 1 2 2v7"/></svg>
+                            </span>
+                            <span class="backend-node-name">Controller</span>
+                            <span class="backend-node-detail" data-api-detail>Ruta</span>
+                        </li>
+                        <li class="backend-node" data-api-node>
+                            <span class="backend-node-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                            </span>
+                            <span class="backend-node-name">Service</span>
+                            <span class="backend-node-detail" data-api-detail>Lógica</span>
+                        </li>
+                        <li class="backend-node" data-api-node>
+                            <span class="backend-node-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+                            </span>
+                            <span class="backend-node-name">Database</span>
+                            <span class="backend-node-detail" data-api-detail>Datos</span>
+                        </li>
+                        <li class="backend-packet" data-api-packet aria-hidden="true"></li>
+                    </ol>
+            
+                    <div class="backend-response">
+                        <div class="backend-response-top">
+                            <span class="backend-response-status" data-api-status role="status" aria-live="polite" aria-atomic="true">Listo para enviar</span>
+                            <span class="backend-format">JSON</span>
+                        </div>
+                        <pre class="backend-json" aria-label="Ejemplo de respuesta JSON"><code data-api-response>{
+  <span class="backend-key">"developer"</span>: <span class="backend-value">"Alfonso"</span>,
+  <span class="backend-key">"focus"</span>: <span class="backend-value">"Java &amp; Spring Boot"</span>
+}</code></pre>
+                        <div class="backend-response-bottom"><span><i aria-hidden="true"></i> Java 17 · Spring Boot</span><span>Simulación visual</span></div>
+                    </div>
+            
+                    <p class="backend-caption">El backend también se puede ver.<span aria-hidden="true">↗</span></p>
                 </div>
-                <div class="floating-card"><span class="floating-icon">{ }</span><span><strong>Backend</strong><small>
-                    construido con cuidado
-                    </small></span><span class="floating-arrow">↗</span>
-                </div>
-                <div class="art-caption">CURIOSIDAD QUE SE CONVIERTE EN CÓDIGO</div>
             </div>
             <a class="scroll-cue" href="#sobre-mi"><span></span> DESLIZA PARA CONOCERME</a>
         </section>
