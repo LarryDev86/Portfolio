@@ -11,10 +11,6 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;
     700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" th:href="@{/css/styles.css}">
-    <link rel="stylesheet" th:href="@{/css/editor-java.css}">
-    <!-- Compatibilidad CSRF si el proyecto utiliza Spring Security. -->
-    <meta name="_csrf" th:if="${_csrf != null}" th:content="${_csrf.token}">
-    <meta name="_csrf_header" th:if="${_csrf != null}" th:content="${_csrf.headerName}">
 </head>
 <body>
 <div class="page-shell">
@@ -24,10 +20,10 @@
             <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a>
         </nav>
         <a class="header-contact"
-        th:href="@{'https://wa.me/' + ${numero}}"
-        target="_blank"
-        rel="noopener noreferrer">
-        Hablemos <span aria-hidden="true">↗</span>
+           th:href="@{'https://wa.me/' + ${numero}}"
+           target="_blank"
+           rel="noopener noreferrer">
+            Hablemos <span aria-hidden="true">↗</span>
         </a>
     </header>
 
@@ -56,77 +52,49 @@
                     <span class="location-divider"></span>
                     <span>Java · Spring Boot · REST</span></div>
             </div>
-            <div class="hero-art" aria-label="Editor Java interactivo con ejecución">
-  <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
-  <div class="art-sun" aria-hidden="true"></div><div class="art-cross cross-one" aria-hidden="true">✳</div><div class="art-cross cross-two" aria-hidden="true">✳</div>
-  <div class="code-window portfolio-code" data-java-editor data-run-url="/api/playground/run" th:attr="data-run-url=@{/api/playground/run}">
-    <div class="window-top"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>Alfonso / Java Playground</span><span class="window-lock" aria-hidden="true">●</span></div>
-    <div class="pc-tabs"><span class="pc-file">Main.java</span><span class="pc-hint">Escribe y ejecuta Java</span></div>
-    <div class="pc-workspace">
-      <pre class="pc-gutter" aria-hidden="true">01
-02
-03
-04
-05
-06
-07
-08
-09
-10
-11
-12</pre>
-      <div class="pc-code-area">
-        <pre class="pc-highlight" aria-hidden="true">public class Main {
-  public static void main(String[] args) {
-    String nombre = &quot;Alfonso&quot;;
-    System.out.println(&quot;Hola, &quot; + nombre);
-
-    int total = 0;
-    for (int i = 1; i &lt;= 5; i++) {
-      total += i;
-    }
-    System.out.println(&quot;Suma: &quot; + total);
-  }
-}</pre>
-        <textarea class="pc-input" aria-label="Editor de Main.java" aria-describedby="java-editor-help" spellcheck="false" autocomplete="off" autocapitalize="off" wrap="off">public class Main {
-  public static void main(String[] args) {
-    String nombre = &quot;Alfonso&quot;;
-    System.out.println(&quot;Hola, &quot; + nombre);
-
-    int total = 0;
-    for (int i = 1; i &lt;= 5; i++) {
-      total += i;
-    }
-    System.out.println(&quot;Suma: &quot; + total);
-  }
-}</textarea>
-      </div>
-    </div>
-    <div class="pc-actions"><button class="pc-primary" type="button" data-run>▶ Ejecutar</button><button type="button" data-reset>Restablecer</button><span class="pc-hint">Ctrl / ⌘ + Enter</span></div>
-    <div class="pc-output"><span class="pc-output-label">CONSOLA · salida y errores de Java</span><pre class="pc-output-text" role="status" aria-live="polite">Pulsa Ejecutar para compilar tu programa.</pre></div>
-    <div class="window-bottom"><span><i aria-hidden="true"></i>Java 17</span><span data-editor-status>Listo</span><span data-position>Ln 1, Col 1</span></div>
-    <p class="pc-help" id="java-editor-help">Usa la clase Main. Tab indenta; Esc y después Tab sale del editor.</p>
-  </div>
-  <div class="floating-card" aria-hidden="true"><span class="floating-icon">&#123; &#125;</span><span><strong>Backend</strong><small>construido con cuidado</small></span><span class="floating-arrow">↗</span></div>
-  <div class="art-caption" aria-hidden="true">CURIOSIDAD QUE SE CONVIERTE EN CÓDIGO</div>
-</div>
-            
+            <div class="hero-art" aria-label="Ilustración decorativa de código y desarrollo">
+                <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+                <div class="art-sun"></div><div class="art-cross cross-one">✳</div><div class="art-cross cross-two">✳</div>
+                <div class="code-window"><div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>Portfolio.java</span><span class="window-lock">●</span></div>
+                    <div class="code-body">
+                        <div>
+                            <b>01</b>
+                            <code>
+                                <span class="code-purple">public class</span>
+                                <span class="code-green">Alfonso</span>
+                                {</code></div><div><b>02</b><code></code></div><div><b>03</b><code>
+                        <span class="code-purple">private</span>
+                        <span class="code-orange">String</span>
+                        enfoque =</code></div><div><b>04</b><code>
+                        <span class="code-yellow">"backend con propósito"</span>
+                        ;</code></div><div><b>05</b><code></code></div><div><b>06</b><code>
+                        <span class="code-purple">void</span> <span class="code-blue">construir</span>() {</code></div><div><b>07</b><code>
+                        <span class="code-green">aprender</span>();</code></div><div><b>08</b><code>    <span class="code-green">crear</span>(
+                        <span class="code-yellow">"algo útil"</span>);</code></div><div><b>09</b><code>  }</code></div><div><b>10</b><code>}</code></div></div>
+                    <div class="window-bottom"><span><i></i> Java 17</span><span>Spring Boot&nbsp; · &nbsp;UTF-8</span></div>
+                </div>
+                <div class="floating-card"><span class="floating-icon">{ }</span><span><strong>Backend</strong><small>
+                    construido con cuidado
+                    </small></span><span class="floating-arrow">↗</span>
+                </div>
+                <div class="art-caption">CURIOSIDAD QUE SE CONVIERTE EN CÓDIGO</div>
+            </div>
             <a class="scroll-cue" href="#sobre-mi"><span></span> DESLIZA PARA CONOCERME</a>
         </section>
 
         <section class="intro section-pad" id="sobre-mi">
             <div class="section-label"><span>01</span> / UN POCO SOBRE MÍ</div>
-                <div class="intro-content">
-                    <h2>Buen código.<br><span>Mejores soluciones.</span></h2>
-                    <div class="intro-text">
-                        <p>Soy técnico superior en <strong>Desarrollo de Aplicaciones Multiplataforma</strong>
-                            y desarrollador Java junior. Trabajo con Spring Boot, APIs REST y bases de datos;
-                            disfruto entendiendo cómo encajan las piezas y cuidando los detalles.</p>
-                        <p>En Accenture he aprendido a investigar incidencias, validar funcionalidades y colaborar en equipos ágiles.
-                            Ahora busco seguir creciendo junto a un equipo que valore el aprendizaje y el trabajo bien hecho.
-                        </p>
-                    </div>
+            <div class="intro-content">
+                <h2>Buen código.<br><span>Mejores soluciones.</span></h2>
+                <div class="intro-text">
+                    <p>Soy técnico superior en <strong>Desarrollo de Aplicaciones Multiplataforma</strong>
+                        y desarrollador Java junior. Trabajo con Spring Boot, APIs REST y bases de datos;
+                        disfruto entendiendo cómo encajan las piezas y cuidando los detalles.</p>
+                    <p>En Accenture he aprendido a investigar incidencias, validar funcionalidades y colaborar en equipos ágiles.
+                        Ahora busco seguir creciendo junto a un equipo que valore el aprendizaje y el trabajo bien hecho.
+                    </p>
                 </div>
+            </div>
             <div class="skill-row">
                 <span class="skill-title">
                     MI CAJA DE HERRAMIENTAS
@@ -433,16 +401,16 @@
                 <span>04</span> / EL SIGUIENTE PASO
             </div>
             <div class="contact-content">
-            <div>
-                <p class="eyebrow">
-                    <span class="status-dot"></span>
-                    ABIERTO A OPORTUNIDADES
-                </p>
-                <h2>¿Construimos<br>algo <em>juntos?</em></h2>
-                <p class="contact-lead">Si buscas a alguien con curiosidad, compromiso y muchas ganas de crecer en backend, me encantará conocerte.</p>
-                <a class="button button-light" href="mailto:redondoalfonso86@gmail.com">Escríbeme un email <span>↗</span>
-                </a>
-            </div>
+                <div>
+                    <p class="eyebrow">
+                        <span class="status-dot"></span>
+                        ABIERTO A OPORTUNIDADES
+                    </p>
+                    <h2>¿Construimos<br>algo <em>juntos?</em></h2>
+                    <p class="contact-lead">Si buscas a alguien con curiosidad, compromiso y muchas ganas de crecer en backend, me encantará conocerte.</p>
+                    <a class="button button-light" href="mailto:redondoalfonso86@gmail.com">Escríbeme un email <span>↗</span>
+                    </a>
+                </div>
                 <div class="contact-details">
                     <span>CONTACTO DIRECTO</span>
                     <a href="mailto:redondoalfonso86@gmail.com">redondoalfonso86@gmail.com</a>
@@ -457,6 +425,5 @@
     </main>
     <footer class="site-footer"><a class="brand" href="#inicio"><span class="brand-mark">AR</span><span>Alfonso Redondo</span></a><span>Hecho con Java, café y curiosidad. © 2026</span><a href="#inicio">Volver arriba ↑</a></footer>
 </div>
-    <script th:src="@{/js/editor-java.js}" defer></script>
 </body>
 </html>
