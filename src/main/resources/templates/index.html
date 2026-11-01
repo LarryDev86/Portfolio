@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#f6f5f1">
     <meta name="description" content="Portfolio de Alfonso Redondo Adame, desarrollador Java y Spring Boot junior en Barcelona.">
     <title>Alfonso Redondo — Desarrollador Java</title>
+    <link rel="icon" th:href="@{/imagenes/icono.png}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
@@ -13,9 +14,9 @@
     <script defer th:src="@{/js/backend-hero.js}" src="../static/js/backend-hero.js"></script>
 </head>
 <body>
-<div class="page-shell">
+<div class="page-shell" id="inicio">
     <header class="site-header">
-        <a class="brand" href="#inicio" aria-label="Ir al inicio"><span class="brand-mark">AR</span><span>Alfonso Redondo</span></a>
+        <a class="brand"><span class="brand-mark">AR</span><span>Alfonso Redondo</span></a>
         <nav class="main-nav" aria-label="Navegación principal">
             <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a>
         </nav>
@@ -28,7 +29,7 @@
     </header>
 
     <main>
-        <section class="hero" id="inicio">
+        <section class="hero">
             <div class="hero-copy">
                 <p class="eyebrow"><span class="status-dot"></span> DISPONIBLE PARA NUEVOS RETOS</p>
                 <h1>Hola, soy <span>Alfonso.</span><br>Construyo cosas<br>con <em>Java.</em></h1>
@@ -101,9 +102,9 @@
                             <span class="backend-format">JSON</span>
                         </div>
                         <pre class="backend-json" aria-label="Ejemplo de respuesta JSON"><code data-api-response>{
-  <span class="backend-key">"developer"</span>: <span class="backend-value">"Alfonso"</span>,
-  <span class="backend-key">"focus"</span>: <span class="backend-value">"Java &amp; Spring Boot"</span>
-}</code></pre>
+                              <span class="backend-key">"developer"</span>: <span class="backend-value">"Alfonso"</span>,
+                              <span class="backend-key">"focus"</span>: <span class="backend-value">"Java &amp; Spring Boot"</span>
+                            }</code></pre>
                         <div class="backend-response-bottom"><span><i aria-hidden="true"></i> Java 17 · Spring Boot</span><span>Simulación visual</span></div>
                     </div>
             
