@@ -1619,14 +1619,6 @@ body {
     color: var(--paper);
 }
 
-.skill-tags img {
-    padding: 4px;
-    width: 48px;
-    height: 48px;
-    background: #e6f4ff;
-    border-radius: 9px;
-}
-
 @media (max-width: 900px) {
     .hero {
         grid-template-columns: minmax(0, 1fr);
