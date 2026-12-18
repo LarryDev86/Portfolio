@@ -615,14 +615,17 @@ body {
     object-fit: contain;
 }
 
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+.skill-tags img:hover {
+    filter: drop-shadow(0 5px 4px rgba(34, 45, 30, 0.24));
+}
+
+@media (prefers-reduced-motion: no-preference) {
     .skill-tags img {
         transition: transform 180ms ease-out, filter 180ms ease-out;
     }
 
     .skill-tags img:hover {
         transform: translateY(-3px) scale(1.15);
-        filter: drop-shadow(0 5px 4px rgba(34, 45, 30, 0.18));
     }
 }
 
