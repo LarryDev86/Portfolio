@@ -604,7 +604,15 @@ body {
     gap: 8px;
 }
 
-.skill-tags span,
+.skill-tags {
+    align-items: center;
+    gap: 14px;
+}
+
+.skill-tags img {
+    object-fit: contain;
+}
+
 .project-tags span {
     padding: 7px 10px;
     background: #eeeee8;
