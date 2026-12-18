@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f6f5f1">
+    <meta name="theme-color" content="#061322">
     <meta name="description" content="Portfolio de Alfonso Redondo Adame, desarrollador Java y Spring Boot junior en Barcelona.">
     <title>Alfonso Redondo — Desarrollador Java</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,9 +13,11 @@
     <script defer th:src="@{/js/backend-hero.js}" src="../static/js/backend-hero.js"></script>
 </head>
 <body>
-<div class="page-shell">
+<div class="page-shell" id="inicio">
+    <img class="circuit-banner" src="../static/imagenes/circuits.webp"
+         th:src="@{/imagenes/circuits.webp}" alt="" fetchpriority="high">
     <header class="site-header">
-        <a class="brand" href="#inicio" aria-label="Ir al inicio"><span class="brand-mark">AR</span><span>Alfonso Redondo</span></a>
+        <a class="brand" href="#inicio" aria-label="Ir al inicio"><span>Alfonso Redondo</span></a>
         <nav class="main-nav" aria-label="Navegación principal">
             <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a>
         </nav>
@@ -23,17 +25,17 @@
            th:href="@{'https://wa.me/' + ${numero}}"
            target="_blank"
            rel="noopener noreferrer">
-            Hablemos
+            Hablemos <svg aria-hidden="true" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 14 14 2M3 2h11v11"/></svg>
         </a>
     </header>
 
     <main>
-        <section class="hero" id="inicio">
+        <section class="hero">
             <div class="hero-copy">
                 <p class="eyebrow"><span class="status-dot"></span> DISPONIBLE PARA NUEVOS RETOS</p>
-                <h1>Hola, soy <span>Alfonso.</span><br>Construyo cosas<br>con <em>Java.</em></h1>
+                <h1>Desarrollador backend junior especializado en <span>Java y Spring Boot.</span></h1>
                 <p class="hero-description">
-                    Desarrollador backend junior especializado en Java y Spring Boot. Me gusta convertir problemas reales en
+                    Me gusta convertir problemas reales en
                     soluciones sencillas, bien construidas y útiles.
                 </p>
                 <div class="hero-actions">
@@ -472,3 +474,4 @@
 </div>
 </body>
 </html>
+
