@@ -12,6 +12,10 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" th:href="@{/css/styles.css(v=4)}" href="../static/css/styles.css">
     <script defer th:src="@{/js/backend-hero.js}" src="../static/js/backend-hero.js"></script>
+    <!-- MODALES DE PROYECTOS -->
+    <div th:replace="~{fragments/project-modals :: projectModals}"></div>
+    <script th:src="@{/js/modals.js}" defer></script>
+    <link rel="stylesheet" th:href="@{/css/modals.css}">
 </head>
 <body>
 <div class="page-shell" id="inicio">
@@ -179,7 +183,7 @@
                      AMIGO INVISIBLE
                 ========================== -->
 
-                <article class="project-card project-friend">
+                <article class="project-card project-friend" data-modal="amigoModal">
 
                     <div class="project-visual friend-visual">
 
@@ -193,8 +197,8 @@
                              alt="Proyecto Amigo Invisible">
 
                         <span class="visual-note">
-                    AMIGO INVISIBLE FAMILIAR · 2026
-                </span>
+                            AMIGO INVISIBLE FAMILIAR · 2026
+                        </span>
 
                     </div>
 
@@ -251,7 +255,7 @@
                      DECOMOOD
                 ========================== -->
 
-                <article class="project-card project-deco">
+                <article class="project-card project-deco" data-modal="decomoodModal">
 
                     <div class="project-visual deco-visual">
 

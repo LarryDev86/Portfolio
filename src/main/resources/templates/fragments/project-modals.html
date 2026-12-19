@@ -1,0 +1,120 @@
+<div xmlns:th="http://www.thymeleaf.org" th:fragment="projectModals">
+
+    <!-- AMIGO INVISIBLE -->
+    <dialog id="amigoModal"
+            class="project-modal"
+            aria-labelledby="amigoModalTitle">
+
+        <button type="button"
+                class="modal-close"
+                aria-label="Cerrar">×</button>
+
+        <div class="modal-content">
+
+            <span class="modal-label">
+                LA HISTORIA DEL PROYECTO
+            </span>
+
+            <h2 id="amigoModalTitle">
+                ¿Cómo nació Amigo Invisible?
+            </h2>
+
+            <img th:src="@{/imagenes/amigo_invisible.png}"
+                 alt="Amigo Invisible familiar">
+
+            <p>
+                Todo comenzó con una tradición familiar:
+                celebrar cada Navidad el Amigo Invisible.
+            </p>
+
+            <p>
+                Un año decidimos utilizar una aplicación web
+                para organizar el sorteo, pero algo salió mal.
+                Dos participantes recibieron la misma asignación
+                y, desgraciadamente, un miembro de la familia
+                se quedó sin regalo.
+            </p>
+
+            <p>
+                A raíz de aquella experiencia, decidí desarrollar
+                mi propia aplicación. El objetivo era mantener
+                viva nuestra tradición sin depender de papeles,
+                sin necesidad de reunir a toda la familia y
+                permitiendo que cada participante pudiera realizar
+                el sorteo desde cualquier lugar del mundo,
+                a cualquier hora y de forma independiente.
+            </p>
+
+            <p>
+                Lo que comenzó como una necesidad familiar
+                se convirtió en una oportunidad para aplicar
+                mis conocimientos de desarrollo de software,
+                creando una solución fiable que garantizara
+                asignaciones únicas y mantuviera la emoción
+                y la privacidad del sorteo.
+            </p>
+
+            <p>
+                <strong>
+                    Porque la tecnología también puede ayudarnos
+                    a mantener vivas nuestras tradiciones,
+                    incluso cuando estamos lejos.
+                </strong>
+            </p>
+
+        </div>
+
+    </dialog>
+
+    <!---DECOMOOD-->
+    <dialog id="decomoodModal"
+            class="project-modal"
+            aria-labelledby="decomoodModalTitle">
+
+        <button type="button"
+                class="modal-close"
+                aria-label="Cerrar">×</button>
+
+        <div class="modal-content">
+
+            <span class="modal-label">
+                LA HISTORIA DEL PROYECTO
+            </span>
+
+            <h2 id="decomoodModalTitle">
+                ¿Cómo nació DecoMood?
+            </h2>
+
+            <img th:src="@{/imagenes/logo-decomood.png}"
+                 alt="Decomood">
+
+            <p>
+                Este proyecto nace con mucho cariño y con la ilusión
+                de ayudar a un amigo a impulsar su empresa de venta
+                de muebles.
+            </p>
+
+            <p>
+                Quise aprovechar mis conocimientos en desarrollo web
+                para regalarle algo especial: una página web que
+                reflejara la esencia de su negocio, le proporcionara
+                presencia digital y le ayudara a llegar a nuevos clientes.
+            </p>
+
+            <p>
+                Más allá del reto técnico, este proyecto representa
+                una forma de apoyar a alguien que ha puesto esfuerzo,
+                dedicación e ilusión en construir su propio negocio.
+            </p>
+
+            <p>
+                <strong>
+                    Porque no todos los proyectos nacen de una necesidad
+                    técnica. Algunos nacen de la amistad y de las ganas
+                    de aportar un granito de arena a los sueños
+                    de los demás.
+                </strong>
+            </p>
+        </div>
+    </dialog>
+</div>
