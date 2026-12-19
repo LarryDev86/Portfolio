@@ -903,7 +903,6 @@ body {
 .project-info {
     padding: 22px 24px 24px;
 }
-
 .project-meta {
     display: flex;
     justify-content: space-between;
@@ -975,6 +974,14 @@ body {
 .project-link:focus-visible {
     outline: 2px solid var(--ink);
     outline-offset: 4px;
+}
+
+/*PARA PROYECTOS EN PROCESO DE CREARSE*/
+[data-modal="migestorModal"] .project-info > p.prox {
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 3px;
 }
 
 /* =========================
