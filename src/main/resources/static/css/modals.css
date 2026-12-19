@@ -187,3 +187,44 @@
         font-size: 22px;
     }
 }
+
+
+/* =========================
+   INTERACCIÓN TÁCTIL
+========================= */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .project-card[data-modal] {
+        transition: transform 0.3s ease,
+                    box-shadow 0.3s ease;
+    }
+
+    /* Tarjeta visible en pantalla */
+
+    .project-card[data-modal].is-visible {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Al pulsar sobre la tarjeta */
+
+    .project-card[data-modal]:active {
+        transform: scale(0.98);
+    }
+}
+
+
+/* ACCESIBILIDAD: MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .project-card[data-modal] {
+        transition: none;
+    }
+
+    .project-card[data-modal].is-visible,
+    .project-card[data-modal]:active {
+        transform: none;
+    }
+}

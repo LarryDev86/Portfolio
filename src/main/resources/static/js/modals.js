@@ -28,3 +28,28 @@ document.querySelectorAll(".project-modal").forEach(modal => {
     });
 
 });
+
+// Interacción de las tarjetas en dispositivos táctiles
+
+if (window.matchMedia("(hover: none) and (pointer: coarse)").matches) {
+
+    const cards = document.querySelectorAll(".project-card[data-modal]");
+
+    const observer = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            entry.target.classList.toggle(
+                "is-visible",
+                entry.isIntersecting
+            );
+
+        });
+
+    }, {
+        threshold: 0.4
+    });
+
+    cards.forEach(card => observer.observe(card));
+
+}
